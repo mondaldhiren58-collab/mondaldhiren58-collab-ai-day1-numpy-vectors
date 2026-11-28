@@ -1,0 +1,1 @@
+# mondaldhiren58-collab-ai-day1-numpy-vectors
